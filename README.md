@@ -1,4 +1,4 @@
-# music-library-app
+# Crate
 
 Brian's music library, served by Navidrome, with MediaMonkey 5 history carried over.
 
